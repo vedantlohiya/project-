@@ -1,0 +1,6 @@
+{
+  "name": "AGENT TRIO — The Production Desk",
+  "description": "An AI-assisted operations workspace for planning, running, and verifying campus events.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

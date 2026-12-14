@@ -1,0 +1,41 @@
+:root {
+  /* Palette — AGENT TRIO Production Desk */
+  --ivory: #F4F2EC;
+  --ivory-elevated: #FAF9F5;
+  --ivory-recessed: #ECE9E0;
+  --ink: #242722;
+  --ink-secondary: #4D5149;
+  --ink-muted: #62665E;
+  --stone: #DCD9D0;
+  --stone-strong: #C9C5BA;
+
+  /* Editorial Functional Accents */
+  --burnt-orange: #D76543;
+  --burnt-orange-text: #B5492B;
+  --burnt-orange-hover: #BD5232;
+  --burnt-orange-tint: #F7E8E3;
+  --olive: #78816A;
+  --olive-strong: #565E4A;
+  --olive-tint: #E9ECE4;
+  --ochre: #A97126;
+  --ochre-tint: #F6EDE0;
+
+  /* Typography */
+  --font-editorial: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-sans: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Geometry — Controlled 8–12px radii */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+
+  /* Elevation — Editorial softness */
+  --shadow-subtle: 0 1px 2px rgba(36, 39, 34, 0.04);
+  --shadow-card: 0 1px 3px rgba(36, 39, 34, 0.04), 0 4px 12px rgba(36, 39, 34, 0.025);
+  --shadow-card-hover: 0 4px 14px rgba(36, 39, 34, 0.07), 0 1px 3px rgba(36, 39, 34, 0.04);
+  --shadow-drawer: -12px 0 36px rgba(36, 39, 34, 0.12);
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
